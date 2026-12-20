@@ -22,27 +22,39 @@ Discover my background, technical skills, and selected software development proj
 
 ## 💻 Technologies & Tools
 
-**Languages**
-- JavaScript
-- TypeScript
-- Java
+## 🛠️ Technologies & Tools
 
-**Frontend**
-- React
-- HTML5
-- CSS3
-- Tailwind CSS
-
-**Backend & Database**
-- Node.js
-- Express.js
-- MySQL
-- Prisma
-
-**Tools**
-- Git & GitHub
-- Visual Studio Code
-
+<table>
+  <tr>
+    <th>💻 Languages</th>
+    <th>🎨 Frontend</th>
+    <th>⚙️ Backend & Database</th>
+    <th>🔧 Tools</th>
+  </tr>
+  <tr>
+    <td align="center">
+      JavaScript<br>
+      TypeScript<br>
+      Java
+    </td>
+    <td align="center">
+      React<br>
+      HTML5<br>
+      CSS3<br>
+      Tailwind CSS
+    </td>
+    <td align="center">
+      Node.js<br>
+      Express.js<br>
+      MySQL<br>
+      Prisma
+    </td>
+    <td align="center">
+      Git & GitHub<br>
+      Visual Studio Code
+    </td>
+  </tr>
+</table>
 ---
 
 ## 🚀 What I'm Working On
