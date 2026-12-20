@@ -20,8 +20,6 @@ Discover my background, technical skills, and selected software development proj
 
 ---
 
-## 💻 Technologies & Tools
-
 ## 🛠️ Technologies & Tools
 
 <table>
@@ -55,7 +53,6 @@ Discover my background, technical skills, and selected software development proj
     </td>
   </tr>
 </table>
----
 
 ## 🚀 What I'm Working On
 
