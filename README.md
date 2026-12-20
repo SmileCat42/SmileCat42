@@ -2,7 +2,7 @@
   <img src="Krittaya’s Cozy Pixel Learning Night.png" alt="Krittaya profile picture" width="100%">
 </p>
 
-# Hi, I'm Krittaya 👋
+# 😽I'm Krittaya 
 
 ### Computer Science Student | Aspiring Full-stack Developer
 
